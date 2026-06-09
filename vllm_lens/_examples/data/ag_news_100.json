@@ -1,0 +1,608 @@
+{
+  "dataset": "ag_news",
+  "n": 100,
+  "num_qa_per_sample": 1,
+  "random_seed": 42,
+  "records": [
+    {
+      "activation_prompt": "U.S. Goods Face Penalties Oked by WTO (AP)\n\nAP - The World Trade Organization imposed penalties Friday on U.S. exports ranging from apples to textiles, escalating a trade dispute the Bush administration has struggled to defuse by unsuccessfully urging Congress to repeal legislation aimed at protecting American steelmakers.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Science/Technology?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Status Report: Wormwood to Screwtape\n\nIt is with the greatest pleasure that I write to you today. Our successes of late have been many and profound, and your advice has helped further our cause immensely. As Our Father Below requested, I have compiled a list of our recent successes and victories. It is difficult to express in words how excited I am at our prospects. ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the scope of this article encompass Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "One Down, Two to Go (Online Commentary)\n\nThe sacking of Prime Minister Gen Khin Nyunt this week came as no great surprise. What did come as a surprise, however, was that the state-run press simply said that he was permitted to retire ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In essence, is this a piece about Science/Technology?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Report to warn of 57bn pensions shortfall\n\nBritons are saving 57 billion a year too little to pay for the costs of retirement, a government-commissioned report is expected to warn today.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you classify this as an article about Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "SEC, ACC to review tapes of Clemson-South Carolina fight before &lt;b&gt;...&lt;/b&gt;\n\nThe Southeastern Conference and Atlantic Coast Conference will review tapes of the fight that broke out in the fourth quarter of the Clemson-South Carolina game before deciding on penalties.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Business-related article?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "The Right Ear Is From Mars\n\nIn a new study, scientists have found that the left and right ears process sound differently.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Polls close in Tunisia\n\nTunisian polls closed Sunday in presidential and parliamentary elections widely expected to be won by the incumbent president and his party.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Science/Technology the central theme of this piece?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Gym gear that avoids exercises in futility\n\nOverindulge this holiday season? To make up for it, many people will shop for high-tech treadmills or mail-order machines that will shrink their thighs while they make low, low monthly payments.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In terms of content, does this piece deal with Sports?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Singing the praises of karaoke #39;s creator\n\nTime magazine once called him  quot;the genius who gave voice to the common man in the 20th century, quot; comparing him (not entirely unseriously) to Mao Zedong and Mohandas Gandhi in influence.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Business-related article?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Eyeing Downturn, Chip Makers Trim Equipment Buying\n\nThe semiconductor industry is showing the first signs of slowing growth, trimming purchases of raw materials and production equipment as demand slows, industry executives and analysts said on Tuesday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Sports?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "People Are Human-Bacteria Hybrid\n\nA group of British scientists believes people should be viewed as 'superorganisms,' made of conglomerations of human, fungal, bacterial and viral cells. It's a sensible view, given that human bodies contain more than 500 bacterial species. By Rowan Hooper.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Islamic group threatens to kill Italian hostages, sets deadline\n\nDUBAI : An Islamist group has threatened to kill two Italian women held hostage in Iraq if Rome does not withdraw its troops from the war-torn country within 24 hours, according to an internet statement.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Malaysia, New Zealand to study free trade agreement\n\nNew Zealand and Malaysia have agreed to carry out studies on a possible free trade deal, Trade Negotiations Minister Jim Sutton was quoted Monday as saying in Jakarta.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the content of this article pertain to Business?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Bill Gates Inundated with Spam\n\nSteve Ballmer said he, too, is among the most spammed people in the world because he gives out his e-mail address in nearly every speech he makes.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In essence, is this a piece about Business?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "New Law Could Sink Check Writers\n\nATLANTA -- New federal laws take effect Thursday that could dramatically shorten the time it takes for a check to clear the bank because the information will now be transmitted electronically.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Sports-related article?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Japan baseball players avert 2nd strike\n\nJapan #39;s professional baseball players averted a second strike this weekend after team representatives softened their stance Thursday and agreed with management that a club may be added next season.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Science/Technology?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Parliament yells  quot;Death to America quot;\n\nOnce again, Iran has sent out a clear signal that it intends to become a nuclear power, presenting President George W. Bush or his successor with the next major foreign policy dilemma.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article primarily address World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Broadband Duopoly Calms Cable, Telecom Battles (Reuters)\n\nReuters - The long-promised battle between U.S.\\cable and telephone companies has so far been more of an uneasy\\peace. Thanks to their duopoly over broadband Internet access,\\it may stay that way.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "New England vs. St Louis\n\nST. LOUIS (Ticker) -- The New England Patriots derailed  quot;The Greatest Show on Turf quot; in Super Bowl XXXVI at the Superdome.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you say this piece focuses on Science/Technology?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Wall St. Bears Claw Back Into the Black (Reuters)\n\nReuters - Short-sellers, Wall Street's dwindling\\band of ultra-cynics, are seeing green again.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is World News the main subject matter of this article?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Judge #39;s ruling too close to home\n\n quot;IG has verified that Colombian judge Oscar Buitrago Reyes, one of three officials suspended by the FIG (world gymnastics body) on August 21, has lived and worked in Ohio for several years, quot; the magazine #39;s website said on Sunday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Business?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Bush, Kerry Pause to Trade Barbs on Iraq (AP)\n\nAP - President Bush and rival Sen. John Kerry paused from private debate practice on Monday to accuse each other of a lack of clarity on Iraq as they campaigned in \"must win\" states for each  #151; the Republican incumbent in Ohio and his Democratic challenger in Wisconsin.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Aznar Denies Madrid Bombs Were Linked to Iraq War\n\nFormer Prime Minister Jose Maria Aznar said Islamic militants tried to use the Madrid train bombings to oust the pro-US ruling party from power in Spain, but not because of its support for the Iraq war.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a World News-related article?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Israel says troops kill three Gaza militants\n\nIsraeli forces have killed three Palestinian militants who tried to attack a Jewish settlement bloc in the Gaza Strip, Israeli security sources say.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Sports the central theme of this piece?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Disney Trial in Georgetown, DE\n\nOctober 20, 2004 - A lawsuit by shareholders against the Walt Disney Company looks like it #39;ll have all the trappings of a high-profile Hollywood legal drama.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the scope of this article encompass Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "S.Korea says it enriched uranium\n\n quot;It was well beyond the level that would be needed for a civilian programme, quot; the Vienna-based diplomat close to the IAEA said.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you describe this as a discussion of World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Grand ayatollah brokers deal\n\nThe senior Shiite cleric #39;s spokesman says that Muqtada al-Sadr #39;s army will abandon the Imam Ali shrine today. BY HANNAH ALLAM.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this writing concentrate on aspects of World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "One Month Later, Fight Over Ohio Continues (AP)\n\nAP - Nearly a month after John Kerry conceded Ohio to President Bush, complaints and challenges about the balloting are mounting as activists including the Rev. Jesse Jackson demand closer scrutiny to ensure the votes are being counted on the up-and-up.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you say this piece focuses on Science/Technology?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Government claims collusion for the first time\n\nInvestigators looking into price manipulation in the natural gas industry charged five former traders Monday, and for the first time accused workers from different companies of colluding to move the market.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. How relevant is this article to Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Feathered embryo found in China\n\nA 121 million-year-old baby arboreal bird, fossilised while still curled in its egg, has been found in China, Science magazine reports this week.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore World News?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Padres Clobber Cardinals 7-3\n\nSAN DIEGO - Ryan Klesko singled in the go-ahead run with none out in the eighth inning and the San Diego Padres beat St. Louis 7-3 Monday night to keep alive their slim playoff hopes and end the Cardinals' nine-game winning streak...",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In terms of content, does this piece deal with Business?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "NIGERIA: NIGERIA: Unions call off strike after 11th-hour govt &lt;b&gt;...&lt;/b&gt;\n\nLAGOS, 15 November (IRIN) - Nigeria #39;s powerful trade unions on Monday called off a general strike planned for the next day after the government, in an eleventh-hour move, offered an almost 10-percent cut in the price of domestic fuels.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore Business?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Genesis wreck still promises data\n\nGenesis Principal Investigator and Lead Scientist Dr. Don Burnett examines material recovered from the Genesis impact site. Inset: Shattered contents of the craft #39;s science canister.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Science/Technology a key subject in this piece?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Faulk rejoins Pats after mother #39;s death\n\nHaving returned to the New England Patriots on Tuesday after a three-week absence, running back Kevin Faulk acknowledged the obvious.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you say this piece focuses on World News?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Bertelsmann 1st-Half Profit Jumps on TV, Music Units (Update2)\n\nBertelsmann AG, whose Random House unit publishes The Da Vinci Code #39; #39; and Bill Clinton #39;s autobiography, said first-half profit quadrupled as earnings improved at its television and music businesses.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Sports the central theme of this piece?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Novell Releases New Linux Management Tool\n\nNovell Inc. on Monday announced at its BrainShare trade show in Barcelona, Spain, the immediate availability of Novell ZENworks 6.6 Linux Management, a Linux software management system.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Sexual abuse trials underway on Pitcairn\n\nPitcairn Island #39;s sex trials have started this morning with Mayor Steve Christian the first to face the court. The prosecution has told the court Mr Christian committed offences against four women between 1964 and 1975.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is World News a key subject in this piece?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Gillard out of shadow treasurer race\n\nJulia Gillard has reportedly bowed out of the race to become shadow treasurer, taking enormous pressure off Opposition Leader Mark Latham.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Business a key subject in this piece?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Bush voted \"Movie Villain of the Year\" (Reuters)\n\nReuters - President George W. Bush may see himself as defender of democracy and compassionate\\conservatism but film fans have voted him \"Movie Villain of the Year\".",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the scope of this article encompass Business?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Oil Up as Ivan Threatens Oil Patch\n\n LONDON (Reuters) - World oil prices shot higher on Monday  as companies operating in the U.S. Gulf of Mexico braced for  output disruptions from powerful Hurricane Ivan.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this writing concentrate on aspects of Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Buy a GM Car at 0 Now, Get the Same Deal in 5 Years\n\nGeneral Motors has a new pitch for car shoppers to coincide with an expected rate hike Wednesday from the Federal Reserve. GM #39;s program, called  quot;Lock  #39;n #39; Roll, quot; will give shoppers who buy a ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the content of this article pertain to Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Neiman Marcus Selling Zeppelin for \\$10M\n\nDALLAS - What do you get for that special someone who has just about everything? How about a personal zeppelin? The 12-seater could be yours for a mere \\$10 million from the 2004 Neiman Marcus Christmas Book.    Other gifts in the book include a \\$1.7 million winged submarine, jeweled Mr...",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Sports-related article?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "CA cutting 5 percent of workforce\n\nComputer Associates International Inc. (CA) plans to cut 800 positions worldwide, 5 percent of its workforce, in hopes of shaving \\$70 million annually off its operating costs.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article primarily address World News?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Firms to post drug data\n\nFaced with a growing clamor for better disclosure, drug manufacturers said yesterday that they will begin a voluntary system of publicly posting the results of clinical trials -- both positive and negative.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Science/Technology?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Before the Bell: CMS, Krispy Kreme Fall\n\n NEW YORK (Reuters) - Shares of CMS Energy Corp. &lt;A HREF=\"http://www.investor.reuters.com/FullQuote.aspx?ticker=CMS.N target=/stocks/quickinfo/fullquote\"&gt;CMS.N&lt;/A&gt;  fell before the bell on Friday after it priced a public  offering of 28.5 million shares at \\$9.10 per share.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Could this be summarized as an article about Science/Technology?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Crude Oil Drops as Threats to Supply From Iraq, Russia Diminish\n\nCrude oil futures fell close to a one- month low on expectations a cease-fire in southern Iraq will reduce the sabotage of oil pipelines and supplies from Russia will increase.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you describe this as a discussion of Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Lions learn to win on road\n\nEAST RUTHERFORD, NJ  The road to respectability for the Detroit Lions has been, well, the road, ironic for a team that went three years and an NFL-record 24 games without winning away from Motown.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Sports?",
+      "target_response": "Yes",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Van Gundy's Rockets Look Too Much Like the Knicks\n\nJeff Van Gundy is nearly three years removed from his time with the Knicks, but escaping the pressure of New York has not given him much relief.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you describe this as a discussion of Sports?",
+      "target_response": "Yes",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Tired Pope Beatifies Mel Gibon #39;s  #39;Muse #39;\n\nPope John Paul, looking tired and speaking with difficulty, put five Catholics on the road to sainthood Sunday, including the 19th century German mystic nun who inspired Mel Gibson #39;s film on Christ #39;s passion.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you classify this as an article about World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Bashir goes to trial\n\nTHE terrorism trial against Muslim Indonesian cleric Abu Bakar Bashir, accused of leading a network linked to al-Qaida, can go ahead, a Jakarta court ruled yesterday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is there a substantial focus on Science/Technology in this article?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Musharraf Says U.S. Must Address Palestinian Dispute (Reuters)\n\nReuters - The United States could lose its war\\on terrorism unless it deals with the political disputes that\\give rise to militant extremism, starting with the Palestinian\\issue, Pakistan President Pervez Musharraf said on Monday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Sports the central theme of this piece?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Bomb kills 11 soldiers in Kashmir\n\nSRINAGAR -- A roadside bomb blew up an army patrol car in a predawn attack today in disputed Kashmir, killing an army major and 10 other men, police said. The blast in Wachi village, located 40 miles south of Srinagar, left a 10-foot wide crater in the road, police officer Imtiyaz Ahmed said. No one immediately claimed responsibility, but police ...",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the content of this article pertain to World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Oil prices charge toward \\$50 a barrel; gasoline prices surge\n\nOil prices charged toward \\$50 a barrel Monday, and gasoline prices surged to \\$1.92 a gallon last week, as petroleum output in the Gulf of Mexico returns at a slower-than-expected rate after Hurricane Ivan and geopolitical unrest keeps traders on edge.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you classify this as an article about Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Intel #39;s Rosedale chip brings WiMax closer\n\nIntel Corp. has begun shipping samples of its first WiMax chip, called Rosedale, and the first network trials based on the technology will start next year, a senior company executive said Tuesday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. How relevant is this article to World News?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "QB controversy? Give Bowden few minutes\n\nFlorida State coach Bobby Bowden didn #39;t play along when asked after Saturday #39;s game if there is a quarterback controversy brewing in Tallahassee.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Sports?",
+      "target_response": "Yes",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "As With Other Chip Makers, Sales Begin to Stall at Philips\n\nSignaling a possible wider slowdown in the semiconductor industry, Royal Philips Electronics on Friday became the latest company to say that sales had begun to stall.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Could this be summarized as an article about Business?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "EU seeks consultations with US on new tax law\n\nThe European Union sought consultations with the United States to determine if new US legislation abolishing contested corporate tax breaks is consistent with World Trade Organization regulations, an EU commission spokeswoman revealed.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under World News?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Linux: The New Desktop OS?\n\nThe debate about using Linux as a desktop OS has been going on for years. With each kernel revision and every new distribution release, we hear that Linux has become a feasible alternative.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you classify this as an article about Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Top Shiite cleric arrives in Najaf to broker peace\n\nIraq #39;s top Shiite cleric made a dramatic return to this violence-wracked city on Thursday aiming to broker a peace deal to end more than three weeks of devastating fighting between US forces and Shiite militants.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. How relevant is this article to World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "IBM seeks dismissal of SCO claims\n\nIBM has filed a 100-page motion with a US district court in an attempt to have some of the claims made against it by The SCO Group dismissed. ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Business?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Peru Splits Up Jailed Lovers Who Led Shining Path\n\n LIMA, Peru (Reuters) - Peru has separated the top two  leaders of Shining Path after more than a decade in jail,  moving Abimael Guzman's longtime lover to a different prison as  it gets tough with rebels who made a mockery of their retrial.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you describe this as a discussion of World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Judge dismisses Hollinger case\n\nA US judge has dismissed the racketeering case against media tycoon Lord Black brought by Hollinger International.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the content of this article pertain to Science/Technology?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "AOL to Be Split Into Four Units (washingtonpost.com)\n\nwashingtonpost.com - America Online Inc. yesterday put new leaders in senior posts and revamped its corporate structure, undertaking a sweeping overhaul just one month before the company plans to slash costs by firing more than 700 employees.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Embarcadero enhances SQL Server backup\n\nEmbarcadero Technologies on Monday is unveiling its DBArtisan Workbench 8.0 database administration tool, featuring enhanced backup capabilities for Microsoft SQL Server databases and support for performance metrics in the Oracle10g database.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Science/Technology-related article?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Iraqi Government Bans Al-Jazeera  quot;Indefinitely quot;\n\nBAGHDAD, Sept 5 (IslamOnline.net  amp; News Agencies) - The US-allied Iraqi government has extended the closure of Al-Jazeera offices in Iraq indefinitely, not only provoking the outrage of the Qatar-based network and media watchdogs, but also casting deep ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article primarily address World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Venezuelan Military Plane Crashes, 16 Killed\n\n CARACAS, Venezuela, Dec 10 (Reuters) - A Venezuelan  military aircraft crashed into a mountainside west of Caracas  on Friday, killing 16 passengers and crew-members aboard  including several senior officers, authorities said.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Business the central theme of this piece?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Harvest time in Indonesia\n\nby our Internet desk, 22 September 2004. Former Indonesian security minister Susilo Bambang Yudhoyono and his advisers are moving ahead with preparations to assume the presidency, discussing policy plans and ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In terms of content, does this piece deal with Sports?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Lemons Ripen Faster than Plums\n\nA venture capitalist in the nano sector is finding some nice pickings.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Business-related article?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Sharon stands firm on withdrawing settlers\n\nIsraeli Prime Minister Ariel Sharon vowed yesterday not to yield to pressure by Jewish settlers to give up his plan to withdraw soldiers and settlers from the Gaza Strip and a portion of the West Bank.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Sports the main subject matter of this article?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Real Madrid Stadium Evacuated in ETA Bomb Threat\n\n MADRID (Reuters) - Some 70,000 people were forced to  evacuate Real Madrid's Santiago Bernabeu stadium minutes before  the end of a league match on Sunday after a bomb threat in the  name of ETA Basque separatist guerrillas.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Science/Technology the main subject matter of this article?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Bears place Tucker on injured reserve\n\nLAKE FOREST, Ill. - The Chicago Bears placed guard Rex Tucker on injured reserve with a hamstring injury on Tuesday and signed safety Jason Shivers from the St.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Business-related article?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Nokia #39;s latest smartphone gives a widescreen view\n\nNokia #39;s latest smartphone, the 7710, takes a widescreen approach to helping users be productive on the move. The device was launched at the mobile phone maker #39;s Mobility Conference in Monaco in Tuesday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "SCO caps legal costs as losses mount\n\nThe SCO Group is looking to cut expenses to make sure it has enough cash to push its lawsuit with IBM, the company announced during its third-quarter earnings conference call yesterday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In terms of content, does this piece deal with Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Summary: Delta #39;s financial woes deepen\n\nBY THE NUMERS: Delta Air Lines Inc. reported a \\$651 million loss in the three months ending Sept. 30, nearly four times its loss compared to a year ago.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore World News?",
+      "target_response": "No",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Notre Dame Says Coach Search Is Ongoing (AP)\n\nAP - Notre Dame's Plan 'A' appears to be heading to Florida.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the content of this article pertain to Sports?",
+      "target_response": "Yes",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "\"Hotel Rwanda\" Portrays Hero Who Fought Genocide\n\nWhen Rwanda plummeted into genocide ten years ago, the event transformed a genial hotelier into an unlikely hero. A new film, &lt;I&gt;Hotel Rwanda,&lt;/I&gt; recounts his story.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article primarily address Sports?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Body of Turk Engineer Found in Afghanistan (AP)\n\nAP - The bullet-riddled body of a kidnapped Turkish engineer was found Wednesday in eastern Afghanistan, a day after he was snatched with his driver and interpreter by a band of armed men, officials said.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. In terms of content, does this piece deal with Science/Technology?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Bowden lands a new GM job\n\nWASHINGTON The Washington-bound Montreal Expos have a general manager, at least for the time being. Former Cincinnati Reds GM Jim Bowden (BOH #39;-den) has been hired for the job.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. To what degree does this article cover Science/Technology?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "French hostages fate rests on spy inquiry\n\nHOPES rose yesterday for two French journalists seized more than three months ago in Iraq after the The Sunday Times obtained a new CD-Rom showing both men apparently well and in good spirits.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is World News a key subject in this piece?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "California proves to be a second-half force\n\nAIR FORCE ACADEMY, Colo. -- J.J. Arrington ran for 181 yards and three touchdowns, and Aaron Rodgers threw for 208 yards and a TD to help No. 13 California pull away from Air Force in a 56-14 victory yesterday. The Bears had touchdowns on their first three possessions and put the game away with five more scores in the second ...",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Sports?",
+      "target_response": "Yes",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "U.N. Wants African Monitors in Darfur Camps (Reuters)\n\nReuters - African monitors should deploy in\\camps for the almost 1.5 million displaced by the conflict in\\Darfur and should also monitor police to help build trust with\\the local community, the United Nations said on Wednesday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. How relevant is this article to Science/Technology?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Germans Arrested in South Africa on Nuclear Charges\n\nA South African court on Thursday charged two German men who live in the country with illegally exporting equipment used to enrich uranium needed to make nuclear weapons.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is World News a key subject in this piece?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Wildcats bowl over Dartmouth -- again\n\nHANOVER, N.H. -- The domination continues. The University of New Hampshire, ranked No. 15, won its fifth straight Granite Bowl over Dartmouth yesterday, pummeling the Big Green, 45-24.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Business the central theme of this piece?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Japanese storm #39;s fatal landslides\n\nTHE death toll from a tropical storm buffeting Japan rose to 17 yesterday, including two men buried inside their homes by mud. Tropical storm Meari has cut a wide swath through Japan ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is World News the main subject matter of this article?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Local Russians shocked by tragedy\n\nSeattle #39;s Russian community reacted with a mixture of sorrow, anger and frustration yesterday: sorrow for the children who died in the hostage crisis at a school in Beslan, Russia; anger ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you classify this as an article about World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Foster #39;s sells ALH shares to Bruandwo\n\nGlobal beverages firm Foster #39;s Group has sold its 10 per cent stake in pubs and bottleshops operator Australian Leisure and Hospitality Group Ltd (ALH) to Woolworths-led Bruandwo for \\$3.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Business a key subject in this piece?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "Toll in China #39;s coal mine explosion reaches 129\n\nBeijing, Oct 27 (PTI) The death toll in the coal mine tragedy in central China #39;s Henan Province has reached 129 but chances of finding the 19 missing miners alive are very slim, the state media reported today.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the scope of this article encompass Business?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "British ruling cheers VoIP industry\n\nCarriers are pleased with system that will allow consumers to transfer fixed-line numbers to their Net phone service.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Secret Service Busts Internet Organized Crime Ring\n\nIn what it called an  quot;Information Age undercover investigation, quot; the US Secret Service announced the arrest of 28 people from eight states and six countries allegedly involved in a global organized cybercrime ring.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you say this piece focuses on Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "US, Europe Differ on How to Rebuke Iran\n\nVIENNA, Austria Sept. 15, 2004 - Differences between the United States and Europe over how firmly to deal with Iran and its suspect nuclear program have resulted in the European Union pushing recommendations that ignore American suggestions.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the scope of this article encompass World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Pan-African Parliament Opens With High Hopes\n\nA lavish ceremony has marked the opening of the second session of the Pan-African Parliament. It is the first time the body is meeting in South Africa, it is permanent host country.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Would you classify this as an article about World News?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "More hospital tests for Latham\n\nOPPOSITION Leader Mark Latham is undergoing further tests at Sydney #39;s St Vincent #39;s Hospital after being diagnosed with pancreatitis. ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this text explore Science/Technology?",
+      "target_response": "No",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Selig Would Welcome Government #39;s Help in Tougher Drug Testing\n\nWhile the leadership of the Major League Baseball Players Association remained silent on the issue of a harsher steroid-testing program following the first day of its annual meetings in Phoenix, Commissioner Bud Selig continued his public campaign to ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Business the main subject matter of this article?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Netline touts open-source move\n\nThe maker of a rival Microsoft Exchange product that went open source says its new beta would have taken 10 times longer to do alone.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is there a substantial focus on Science/Technology in this article?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Harrington Wins in Germany to End Slump (AP)\n\nAP - Padraig Harrington rallied to a three-stroke victory in the German Masters on a windy Sunday, closing with a 2-under-par 70 and giving his game a big boost before the Ryder Cup.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this be considered a Business-related article?",
+      "target_response": "No",
+      "ds_label": "Sports"
+    },
+    {
+      "activation_prompt": "Mortgage Applications Up - MBA\n\n NEW YORK (Reuters) - New applications for U.S. home  mortgages rose last week as lower interest rates spurred  purchases, an industry group said on Wednesday.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is Business the main subject matter of this article?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    },
+    {
+      "activation_prompt": "The conspiracy game: JFK #39;s assassination is turned into computer &lt;b&gt;...&lt;/b&gt;\n\nFor years, experts have argued over who killed President John Kennedy and whether it was the work of a lone gunman. Now, after four decades of endless speculation, a ",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does this article delve into matters concerning Sports?",
+      "target_response": "No",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "Israeli reservists deal with double lives of being civilians and &lt;b&gt;...&lt;/b&gt;\n\nAt home, Eran Kurtzer is a suburbanite with a wife, baby daughter and small insurance agency. But for six weeks a year, 33-year-old Kurtzer is an army major leading a company of paratroopers on patrols through olive groves on the hills of the West Bank.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Is World News a key subject in this piece?",
+      "target_response": "Yes",
+      "ds_label": "World News"
+    },
+    {
+      "activation_prompt": "Consumers flock to online shops\n\nE-commerce is looking healthy in the UK although the exact figures are in dispute.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Can this article be categorized under Science/Technology?",
+      "target_response": "Yes",
+      "ds_label": "Science/Technology"
+    },
+    {
+      "activation_prompt": "F5 Networks bests consensus on strong revenue growth\n\nSeattle-based F5 Networks Inc. said net profit in its fiscal fourth quarter was \\$15.8 million, or 43 per diluted share, compared with \\$1.",
+      "classification_prompt": "Answer with 'Yes' or 'No' only. Does the scope of this article encompass Business?",
+      "target_response": "Yes",
+      "ds_label": "Business"
+    }
+  ]
+}
