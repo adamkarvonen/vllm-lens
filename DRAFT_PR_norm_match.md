@@ -13,7 +13,7 @@ This was found while reproducing the Activation Oracles eval through vllm-lens. 
 magnitude equals `‖residual_stream‖ · scale`. On fused-residual architectures
 (Qwen2/Qwen3, Gemma-3, Llama, …) it was instead scaled to the norm of only the
 MLP-delta half of the residual tuple (0.49× the full
-residual norm on Qwen3-8B), so steering was systematically
+residual norm on Qwen3-0.6B), so steering was systematically
 under-applied.
 
 On a simple AG News classification eval this caused significant mismatch with the HF reference score and decreased accuracy from 83% to 51% (random chance) on Gemma-3-27B-IT.
