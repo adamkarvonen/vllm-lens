@@ -42,6 +42,8 @@ vllm-lens (fixed)   4.00           ✓
 
 Feel free to use the fix I've been using or develop your own. I'm not sure about adding a `norm_ref` variable as the best fix here but it works for my use case.
 
+The repro/eval scripts linked above are here for your reference — I've intentionally left them out of the repo rather than adding them as tests. Use or adapt them if you'd like. The only test this PR adds is the lightweight `test_steering.py` case below.
+
 Claude details below:
 
 ## Summary
@@ -107,7 +109,8 @@ Adds `TestSteering::test_norm_match_scales_to_residual_stream` to
 
 ## Notes
 
-- The docstring on `SteeringVector.norm_match` says it "preserves the final
-  norm"; the implementation (both before and after this PR) adds without
-  renormalizing the final residual, matching the HF reference. Not changed here,
-  but worth a docstring follow-up.
+- Also corrects the `SteeringVector.norm_match` docstring, which claimed it
+  rescales the hidden state to *preserve* the original per-token L2 norm. It
+  doesn't — it scales the *added* vector to the residual norm (×`scale`) and
+  adds it, so the final norm grows. The docstring now matches the
+  implementation.
